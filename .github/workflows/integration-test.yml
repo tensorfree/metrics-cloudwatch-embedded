@@ -23,7 +23,7 @@ jobs:
           with:
             version: 0.10.0
         - name: install SAM
-          uses: aws-actions/setup-sam@v2
+          uses: aws-actions/setup-sam@v3
           with:
             use-installer: true
         - uses: actions/checkout@v3
