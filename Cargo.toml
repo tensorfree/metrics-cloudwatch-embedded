@@ -37,7 +37,7 @@ futures = "0.3"
 bytes = "1"
 
 [dev-dependencies]
-criterion = { version = "0.5", features = ["async_tokio"] }
+criterion = { version = "0.8", features = ["async_tokio"] }
 rusty-fork = "0.3.0"
 tokio = { version = "1", features = ["macros"] }
 tracing-subscriber = { version = "0.3", default-features = false, features = [
